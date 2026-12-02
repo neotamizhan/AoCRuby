@@ -1,2 +1,2 @@
-require './2025/day-03/runner'
+require './2026/day-02/runner'
 process

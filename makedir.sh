@@ -1,4 +1,4 @@
-cd 2025
+cd 2026
 mkdir day-$1
 cd day-$1
 cp ../../bootstrap.rb runner.rb
